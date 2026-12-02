@@ -1121,5 +1121,21 @@ html[data-theme=dark] .pub:hover {
     justify-content: center;
   }
 }
+.press-list.podcast li::before {
+  content: "\f130";
+}
+
+article h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.6rem;
+  color: var(--global-text-color-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.press-list.book li::before {
+  content: "\f02d";
+}
 
 /*# sourceMappingURL=main.css.map */
