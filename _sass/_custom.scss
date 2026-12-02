@@ -395,3 +395,23 @@ html[data-theme='dark'] {
     .social .contact-icons { justify-content: center; }
   }
 }
+
+// Podcast list: microphone icon instead of newspaper
+.press-list.podcast li::before {
+  content: "\f130";
+}
+
+// Sub-headings (e.g. Articles / Podcast)
+article h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.6rem;
+  color: var(--global-text-color-light);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+// Book list: book icon
+.press-list.book li::before {
+  content: "\f02d";
+}
